@@ -1,3 +1,9 @@
+# dsims (development version)
+
+Bug Fixes
+
+* `make.density()` (via `get.density.surface()`) no longer fails with "incorrect number of dimensions" when the grid over a stratum has a single cell.
+
 # dsims 1.0.6
 
 Bug Fixes
