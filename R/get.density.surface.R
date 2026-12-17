@@ -27,7 +27,7 @@ get.density.surface <- function(region, x.space, y.space, constant = numeric(0),
     # Get the bottom left corner points - do before clipping so know there are 5 rows per cell!
     grid.coords <- sf::st_coordinates(grid.cells)
     index <- seq(1, nrow(grid.coords), by = 5)
-    grid.coords <- grid.coords[index,]
+    grid.coords <- grid.coords[index, , drop = FALSE]
     # Add data columns
     density.constant <- ifelse(length(constant) > 0, constant[i], NA)
     data.grid <- sf::st_as_sf(data.frame(strata = rep(strata.names[i],length(grid.cells)),
